@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">FormProduct</string>
+    <string name="product_name">Nombre del producto</string>
+    <string name="product_price">Precio</string>
+    <string name="product_category">Categoría</string>
+    <string name="product_available">Disponible</string>
+    <string name="save">Guardar</string>
+
+    <string name="err_product_name">Ingresa el nombre del producto.</string>
+    <string name="err_product_price">Ingresa un precio válido (&gt; 0).</string>
+    <string name="category_error">Selecciona una categoría.</string>
+
+    <string name="available_yes">Sí</string>
+    <string name="available_no">No</string>
+    <string name="product_saved_toast">Guardado: %1$s | S/ %2$.2f | %3$s | Disponible: %4$s</string>
+</resources>

@@ -1,0 +1,11 @@
+<resources>
+    <string-array name="product_categories">
+        <item>Selecciona una categoría</item>
+        <item>Electrónica</item>
+        <item>Ropa</item>
+        <item>Hogar</item>
+        <item>Alimentos</item>
+        <item>Juguetes</item>
+        <item>Libros</item>
+    </string-array>
+</resources>
